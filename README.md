@@ -113,7 +113,7 @@ string code = Json2Sharp.Parse("Person", """{ "id": 1, "name": "John" }""");
  *
  * public sealed record Person(
  *     [property: JsonPropertyName("id")] int Id,
- *     [property: JsonPropertyName("name")] bool Name
+ *     [property: JsonPropertyName("name")] string Name
  * );
  */
 ```
